@@ -41,9 +41,11 @@ class _CustomCardViewState extends State<CustomCardView> {
               child: CachedNetworkImage(
                 imageUrl: widget.productModel.image,
                 placeholder: (context, url) =>
-                const CircularProgressIndicator(),
+                const Center(child: CircularProgressIndicator()),
                 errorWidget: (context, url, error) =>
                 const Icon(Icons.error , color: Colors.red,),
+                width: 120,
+                height: 120,
               )
             ),
              const  Gap(5),
