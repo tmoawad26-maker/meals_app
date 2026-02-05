@@ -14,11 +14,14 @@ class CreateGridView extends StatelessWidget {
             crossAxisCount: 2,
             mainAxisSpacing: 2,
             crossAxisSpacing: 2,
-            childAspectRatio: 4/8
+            childAspectRatio: 4/6.8
         ),
         itemBuilder: (context, index) {
-          return CustomCardView(
-              productModel: products[index]
+          return Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 15),
+            child: CustomCardView(
+                productModel: products[index]
+            ),
           );
         },
         itemCount: products.length
