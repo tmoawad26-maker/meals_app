@@ -37,7 +37,7 @@ class _CustomCardViewState extends State<CustomCardView> {
           mainAxisAlignment: MainAxisAlignment.start,
           children: [
             Padding(
-              padding: const EdgeInsets.only(top: 15),
+              padding: const EdgeInsets.only(top: 10),
               child: CachedNetworkImage(
                 imageUrl: widget.productModel.image,
                 placeholder: (context, url) =>
