@@ -19,4 +19,5 @@ class AppColorsDark
   static const textFieldColor = Color(0xFF000000);
   static const bottomNavigationBarColor = Colors.transparent;
   static const enabledBorder = Colors.white;
+  static const loadingIndicatorColor = Colors.blue;
 }

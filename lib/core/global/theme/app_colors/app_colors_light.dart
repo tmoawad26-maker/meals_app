@@ -26,4 +26,5 @@ class AppColorsLight
   static const listTileColor =  Color(0xFFF5F5F5);
   static const textElevatedButtonColor = Colors.white;
   static const profileButtonColor = Colors.white;
+  static const loadingIndicatorColor = Colors.blue;
 }
