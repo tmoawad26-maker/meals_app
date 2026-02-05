@@ -39,4 +39,7 @@ ThemeData getDarkTheme() => ThemeData(
   cardTheme: const CardTheme(
     color: AppColorsDark.cardItemColor,
   ),
+  progressIndicatorTheme: const ProgressIndicatorThemeData(
+    color: AppColorsDark.loadingIndicatorColor
+  )
 );

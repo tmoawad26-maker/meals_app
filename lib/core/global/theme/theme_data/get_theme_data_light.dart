@@ -55,4 +55,7 @@ import '../app_colors/app_colors_light.dart';
       ),
         tileColor: AppColorsLight.listTileColor
   ),
+      progressIndicatorTheme: const ProgressIndicatorThemeData(
+        color: AppColorsLight.loadingIndicatorColor
+      )
   );
